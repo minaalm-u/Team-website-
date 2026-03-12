@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Search Page</title>
+
+<link rel="stylesheet" href="css/styles.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="dashboard-wrapper">
+
+<!-- HEADER -->
+
+<div class="dashboard-header">
+
+<h1>SEARCH PAGE</h1>
+
+<div class="header-icons">
+<span class="icon">🔔</span>
+<span class="icon">👤</span>
+</div>
+
+</div>
+
+
+<!-- MAIN BOX -->
+
+<div class="dashboard-box">
+
+<div class="search-layout">
+
+<!-- LEFT SIDE -->
+
+<div class="search-left">
+
+<h3 class="section-title">FILTERS:</h3>
+
+<div class="filters">
+
+<div class="filter-box">
+<label>📅 DATE:</label>
+<select>
+<option>Select</option>
+</select>
+</div>
+
+<div class="filter-box">
+<label>ℹ TYPE:</label>
+<select>
+<option>Select</option>
+<option>Room</option>
+<option>Book</option>
+<option>Equipment</option>
+</select>
+</div>
+
+<div class="filter-box">
+<label>📶 CAPACITY:</label>
+<select>
+<option>Select</option>
+<option>1-5</option>
+<option>5-10</option>
+<option>10+</option>
+</select>
+</div>
+
+</div>
+
+
+<h3 class="section-title">CATEGORIES:</h3>
+
+<div class="categories">
+
+<div class="category">
+<div class="icon-large">🏢</div>
+<button>Rooms</button>
+</div>
+
+<div class="category">
+<div class="icon-large">📚</div>
+<button>Books</button>
+</div>
+
+<div class="category">
+<div class="icon-large">💻</div>
+<button>Equipment</button>
+</div>
+
+</div>
+
+</div>
+
+
+<!-- RIGHT SIDE -->
+
+<div class="search-right">
+
+<h3>RECOMMENDED FOR YOU:</h3>
+
+<div class="recommend-box">
+
+<hr>
+<hr>
+<hr>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+
+</html>
+
+<select id="typeFilter" onchange="filterResources()">
+<option value="">Select Type</option>
+<option value="room">Room</option>
+<option value="equipment">Equipment</option>
+<option value="book">Book</option>
+</select>
+
+<ul id="results"></ul>
+
+<script src="js/search.js"></script>
